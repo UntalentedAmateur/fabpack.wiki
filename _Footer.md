@@ -1,1 +1,1 @@
-_Untalented Amateur's FabPack Wiki_  ![Untalented Amateur!](https://avatars.githubusercontent.com/u/73374960?s=40&v=4)
+_Untalented Amateur's FabPack Wiki_ - A Tuned Fabric Modpack for Minecraft 1.18.2+
